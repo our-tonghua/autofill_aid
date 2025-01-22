@@ -1,0 +1,20 @@
+{
+  "name": "application-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that organizes resumes and autofills job applications.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "demo": "node scripts/serve.mjs",
+    "test": "node --test test/parser.test.js test/matcher.test.js test/fill.test.js test/docx.test.js test/ai-json.test.js test/resume-file.test.js test/prompts.test.js",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "linkedom": "^0.18.15"
+  }
+}
