@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Application Desk</title>
+  <link rel="stylesheet" href="../ui/tokens.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="pop">
+    <header class="brand">
+      <span id="mark" class="logo"></span>
+      <div>
+        <p class="eyebrow">Application desk</p>
+        <h1 id="name">Loading</h1>
+        <p id="detail" class="muted"></p>
+      </div>
+    </header>
+    <button id="fill" class="btn primary" type="button">Fill this page</button>
+    <button id="draft" class="btn" type="button">Draft written answers</button>
+    <div id="list"></div>
+    <button id="open" class="btn" type="button">Open desk</button>
+    <p id="status" class="status" role="status"></p>
+    <p class="hint">Shortcut <span id="shortcut">Alt+Shift+F</span></p>
+  </div>
+  <script type="module" src="./popup.js"></script>
+</body>
+</html>
