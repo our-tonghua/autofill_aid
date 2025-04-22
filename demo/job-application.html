@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff engineer — Northwind</title>
+  <link rel="stylesheet" href="/src/ui/tokens.css">
+  <link rel="stylesheet" href="/src/content/highlight.css">
+  <link rel="stylesheet" href="/demo/preview.css">
+</head>
+<body>
+  <div class="layout">
+    <main class="form">
+      <p class="kicker">Northwind · Careers</p>
+      <h1>Staff engineer</h1>
+      <p>This page is a stand-in application. The button uses the same fill engine as the extension.</p>
+      <form id="application">
+        <div class="grid">
+          <label>First name <input id="first" name="firstName" autocomplete="given-name"></label>
+          <label>Last name <input id="last" name="lastName" autocomplete="family-name"></label>
+          <label>Email <input id="email" type="email" name="email" autocomplete="email"></label>
+          <label>Phone <input id="phone" type="tel" name="phone" autocomplete="tel"></label>
+          <label>City <input id="city" name="city" autocomplete="address-level2"></label>
+          <label>State <input id="state" name="state" autocomplete="address-level1"></label>
+          <label>LinkedIn URL <input id="linkedin" name="linkedin" type="url"></label>
+          <label>GitHub <input id="github" name="github" type="url"></label>
+          <label>Current company <input id="company" name="organization" autocomplete="organization"></label>
+          <label>Current title <input id="title" name="title" autocomplete="organization-title"></label>
+          <label>Years of experience <input id="years" name="years"></label>
+          <label>Username <input id="username" name="username" value="keep-this"></label>
+        </div>
+        <label>Professional summary <textarea id="summary" name="summary"></textarea></label>
+        <fieldset>
+          <legend>Are you authorized to work in the United States?</legend>
+          <label class="check"><input type="radio" name="auth" value="yes"> Yes</label>
+          <label class="check"><input type="radio" name="auth" value="no"> No</label>
+        </fieldset>
+        <label class="check"><input id="terms" type="checkbox"> I agree to the terms</label>
+        <label>Why do you want to work here? <textarea id="why" name="why"></textarea></label>
+        <h2>My information</h2>
+        <div class="wd-row"><label>Country*</label><div><div><select id="country" name="country"><option>Please Select</option><option value="usa">United States of America</option><option value="uk">United Kingdom</option><option value="ca">Canada</option></select></div></div></div>
+        <div class="wd-row"><label>Phone Device Type*</label><div><select id="device" name="phoneDeviceType"><option>Please Select</option><option value="mobile">Mobile</option><option value="landline">Landline</option></select></div></div>
+        <div class="wd-row"><label>Country Phone Code*</label><div><select id="code" name="phoneCode"><option>Please Select</option><option value="us">United States of America (+1)</option><option value="ca">Canada (+1)</option><option value="uk">United Kingdom (+44)</option></select></div></div>
+        <div class="wd-row"><label>Phone number*</label><div><div><input id="phone-number" name="phoneNumber"></div></div></div>
+        <div class="wd-row"><label>Phone Extension</label><div><input id="extension" name="phoneExtension"></div></div>
+        <div class="wd-row"><label>How did you hear about us?*</label><div><select id="source" name="source"><option>Please Select</option><option value="linkedin">LinkedIn</option><option value="site">Company Website</option><option value="referral">Employee Referral</option></select></div></div>
+        <label>Resume <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx,.txt,text/plain,application/pdf"></label>
+        <label>Cover letter <input id="cover" name="coverLetter" type="file" accept=".pdf,.doc,.docx,application/pdf"></label>
+      </form>
+    </main>
+    <aside class="side">
+      <p class="kicker">Fill engine</p>
+      <h2>Mina Ellison</h2>
+      <p>Profile fields fill immediately. The original resume file is placed in the resume upload. The essay and cover letter stay empty.</p>
+      <div class="row">
+        <button id="fill" class="primary" type="button">Fill from resume</button>
+        <button id="clear" type="button">Clear</button>
+        <a class="link" href="/src/sidepanel/index.html">Open the desk</a>
+      </div>
+      <label class="check"><input id="overwrite" type="checkbox"> Replace the username too, if it matched</label>
+      <h3>Result</h3>
+      <pre id="log">Nothing filled yet.</pre>
+    </aside>
+  </div>
+  <script type="module" src="/demo/preview.js"></script>
+</body>
+</html>
