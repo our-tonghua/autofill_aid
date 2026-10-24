@@ -1,4 +1,6 @@
-*.ts linguist-detectable=true
-*.js linguist-detectable=true
-*.css linguist-detectable=true
+*.ts linguist-language=TypeScript
+*.js linguist-language=JavaScript
+*.css linguist-language=CSS
+*.json linguist-language=JSON
 vendor/** linguist-vendored=true
+demo/** linguist-vendored=true
